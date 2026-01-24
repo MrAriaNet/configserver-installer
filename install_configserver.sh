@@ -52,7 +52,7 @@ install_package () {
     progress_bar 2
     cd /usr/src
     rm -fv /usr/src/${NAME}.tgz
-    wget -q https://github.com/waytotheweb/scripts/raw/main/${NAME}.tgz
+    wget -4 -q https://github.com/MrAriaNet/scripts/raw/main/${NAME}.tgz
     tar -xzf ${NAME}.tgz
     cd ${NAME}
     sh install.sh
